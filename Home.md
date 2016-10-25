@@ -1,1 +1,1 @@
-Welcome to the annotationsforall wiki!
+Welcome to the Annotations For All wiki!
